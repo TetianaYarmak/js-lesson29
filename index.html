@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Масиви</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <h1>Урок 29. Масиви.</h1>
+
+  <h2>Мінімум</h2>
+
+  <p class="question">Створи масив «Список покупок». Кожен елемент масиву є об'єктом, який містить назву продукту,
+    кількість і куплений він чи ні, ціну за одиницю товару, сума. Написати кілька функцій для роботи з таким масивом:
+  </p>
+  <span class="answer">Назва масиву shoppingList, реалізація в консолі.</span>
+
+  <p class="question">Виводити весь список на екран таким чином, щоб спочатку йшли продукти, що ще не придбані, а потім
+    - ті, що вже придбали.</p>
+  <span class="answer">displayShoppingList(shoppingList)</span>
+
+  <p class="question">Покупка продукту. Функція приймає назву продукту і відзначає його як придбаний.</p>
+  <span class="answer">purchaseItem(shoppingList, "Молоко")</span>
+
+  <h2>Норма</h2>
+
+  <p class="question">Видалення продукту зі списку (видалення повинно проводитися шляхом створення нового масиву, в
+    якому продукт, що ми шукаємо, буде відсутнім)</p>
+  <span class="answer">removeItem(shoppingList, "Хліб")</span>
+  <p class="question">
+    Додавання покупки в список. Враховуй, що при додаванні покупки з уже існуючим в списку продуктом, необхідно
+    збільшувати кількість в існуючій покупці, а не додавати нову. При цьому також повинна змінитися сума, наприклад,
+    якщо ціна за одиницю 12, а кількості товарів стало 2, то сума буде 24.
+  </p>
+  <span class="answer">addItem(shoppingList, { name: "Молоко", quantity: 1, purchased: false, pricePerUnit: 65 })</span>
+
+  <h2>Максимум</h2>
+
+  <p class="question">Підрахунок суми всіх продуктів (враховуючи кількість кожного) в списку.</p>
+  <span class="answer">console.log("Загальна сума всіх продуктів:", calculateTotalSum(shoppingList));</span>
+
+  <p class="question">Підрахунок суми всіх придбаних продуктів.</p>
+  <span class="answer">console.log("Загальна сума придбаних продуктів:",
+    calculateTotalPurchasedSum(shoppingList));</span>
+
+  <p class="question">Підрахунок суми всіх (не) придбаних продуктів.</p>
+  <span class="answer">console.log("Загальна сума непридбаних продуктів:",
+    calculateTotalNotPurchasedSum(shoppingList));</span>
+
+  <p class="question">Показання продуктів в залежності від суми, (від більшого до меншого / від меншого до більшого, в
+    залежності від параметра функції, який вона приймає)</p>
+  <span class="answer">console.log("Продукти від більшого до меншого за сумою:", sortItemsByTotal(shoppingList,
+    false));</span>
+  <span class="answer">console.log("Продукти від меншого до більшого за сумою:", sortItemsByTotal(shoppingList,
+    true));</span>
+
+</body>
+
+</html>

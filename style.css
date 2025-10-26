@@ -1,0 +1,41 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: 2em;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.5em;
+  color: #34495e;
+  margin-top: 30px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.question {
+  background-color: #eef;
+  border-left: 4px solid #5c8df6;
+  padding: 10px;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.answer {
+  display: block;
+  background-color: #e8f5e9;
+  border-left: 4px solid #4caf50;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-family: monospace;
+  color: #1b491e;
+  font-size: 1.2em;
+}
